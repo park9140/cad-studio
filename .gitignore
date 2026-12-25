@@ -1,0 +1,10 @@
+node_modules/
+dist/
+**/dist/
+**/sliced_*/
+**/exports/
+result.json
+.DS_Store
+*.log
+.env
+.env.*

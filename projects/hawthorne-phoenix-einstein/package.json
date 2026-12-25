@@ -1,0 +1,34 @@
+{
+  "name": "@cad-studio/project-hawthorne-phoenix-einstein",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild:meshes": "tsx scripts/prebuild_meshes.ts",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@cad-studio/cad-core": "*",
+    "@cad-studio/studio-ui": "*",
+    "brepjs": "^20.28.5",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.84.0",
+    "occt-wasm": "^5.21.0",
+    "polygon-clipping": "^0.15.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
